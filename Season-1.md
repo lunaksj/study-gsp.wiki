@@ -5,4 +5,5 @@
 3. 스터디 마무리 시 회고
 
 ## 2016
+* [2016.12.27.Tue](https://github.com/lunaksj/study-gsp/wiki/2016.12.21.Tue)
 * [2016.12.21.Wed](https://github.com/lunaksj/study-gsp/wiki/2016.12.21.Wed)
